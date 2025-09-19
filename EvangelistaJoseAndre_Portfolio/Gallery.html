@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Gallery</title>
+
+	<style>
+		body {
+			background-image: radial-gradient(maroon 40%, #B53333);
+			margin: 0;
+			padding: 0;
+			font-family: Arial;
+		}
+
+		a {
+			font-size: 20px;
+			color: ghostwhite;
+			text-decoration: none;
+		}
+
+		.header {
+			display: flex;
+			flex-direction: row;
+			background-color: #240707;
+			align-items: center;
+			height: 50px;
+			border: 1px solid white;
+			border-radius: 8px;
+			margin: 20px auto;
+			width: 90%;
+			max-width: 1200px;
+			justify-content: center;
+			flex-wrap: wrap;
+			gap: 15px;
+			padding: 0 10px;
+		}
+
+		.header > div {
+			margin: 0 !important;
+		}
+
+		h1 {
+			text-align: center;
+			color: white;
+			margin: 30px 0 40px;
+			font-size: 2.5rem;
+		}
+
+		.image-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 25px;
+			padding: 0 20px 40px;
+			max-width: 1300px;
+			margin: 0 auto;
+		}
+
+		.image-grid > div {
+			background: rgba(255, 255, 255, 0.1);
+			padding: 15px;
+			border-radius: 12px;
+			text-align: center;
+			box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+			transition: transform 0.3s;
+		}
+
+		.image-grid > div:hover {
+			transform: translateY(-5px);
+		}
+
+		.image-grid img {
+			width: 100%;
+			height: auto;
+			border-radius: 8px;
+			margin-bottom: 12px;
+		}
+
+		.image-grid p {
+			color: white;
+			margin: 8px 0;
+			font-size: 16px;
+			line-height: 1.4;
+		}
+
+		@media screen and (max-width: 768px) {
+			.image-grid {
+				grid-template-columns: repeat(2, 1fr);
+				padding: 0 15px;
+			}
+
+			h1 {
+				font-size: 2rem;
+			}
+		}
+
+		@media screen and (max-width: 480px) {
+			.image-grid {
+				grid-template-columns: 1fr;
+				padding: 0 10px;
+			}
+
+			.header {
+				height: auto;
+				flex-direction: column;
+				padding: 15px 10px;
+			}
+
+			h1 {
+				font-size: 1.8rem;
+				margin: 20px 0 30px;
+			}
+
+			.image-grid img {
+				max-width: 100%;
+				height: auto;
+			}
+
+			.image-grid p {
+				font-size: 15px;
+			}
+		}
+	</style>
+</head>
+<body>
+
+	<div class="header">
+		<div><a class="SHOWCASE" href="showcase.html">SHOWCASE</a></div>
+		<div><a class="PROJECTS" href="Projects.html">PROJECTS</a></div>
+		<div><a class="Return" href="homepage.html">HOME</a></div>
+	</div>
+
+	<h1>MY GALLERY</h1>
+
+	<div class="image-grid">
+
+		<div class="image-1">
+			<img class="Photo1" src="Images/antipolo_me.jpg" alt="Antipolo Trip">
+			<p class="Photo1-desc">First time going to Antipolo alone with my friends. First time going on a roadtrip by myself.</p>
+		</div>
+
+		<div class="image-2">
+			<img class="Photo2" src="Images/cosplay me mirror pic.jpg" alt="Cosplay Mirror Pic">
+			<p class="Photo2-desc">A friend did my makeup and eyebrows for me. Definitely enjoying myself thanks to her.</p>
+		</div>
+
+		<div class="image-3">
+			<img class="Photo3" src="Images/cosplay me bird view.jpg" alt="Cosplay Bird View">
+			<p class="Photo3-desc">Cosplayed for creative shots. My cheerbench coach really knows how to make us shine in our pictures.</p>
+		</div>
+
+		<div class="image-4">
+			<img class="Photo4" src="Images/474665894_634122885812428_9178226912977420105_n_634122882479095.jpg" alt="Squid Game">
+			<p class="Photo4-desc">SQUID GAME ERA.</p>
+		</div>
+
+		<div class="image-5">
+			<img class="Photo5" src="Images/gr11 achievers.jpg" alt="Grade 11 Achievers">
+			<p class="Photo5-desc">Achieving a GWA of 95 in grade 11 and my first time hitting with high honors.</p>
+		</div>
+
+		<div class="image-6">
+			<img class="Photo6" src="Images/gr11 kiddos.jpg" alt="Grade 11 Friends">
+			<p class="Photo6-desc">Thanks for making my first year in senior high memorable and fun. Goodluck to all our journeys.</p>
+		</div>
+
+		<div class="image-7">
+			<img class="Photo7" src="Images/the duo in question 1.jpg" alt="7-Year Friends">
+			<p class="Photo7-desc">Friends for 7 years and going and got reunited in grade 12.</p>
+		</div>
+
+		<div class="image-8">
+			<img class="Photo8" src="Images/kuya doc ey.jpg" alt="Pillar Grad Pic">
+			<p class="Photo8-desc">Creative shot for the pillar graduation pic has never been more fun.</p>
+		</div>
+
+		<div class="image-9">
+			<img class="Photo9" src="Images/the squad sa ft.jpg" alt="Squad at FT">
+			<p class="Photo9-desc">Ey maangas kahit san mapadpad.</p>
+		</div>
+
+		<div class="image-10">
+			<img class="Photo10" src="Images/the squad sa 711.jpg" alt="Squad at 7/11">
+			<p class="Photo10-desc">Syempre hindi malilimutan ang mirror pic.</p>
+		</div>
+
+		<div class="image-11">
+			<img class="Photo11" src="Images/me nung ft.jpg" alt="Me at FT">
+			<p class="Photo11-desc">Napatali rin ako ng sapatos.</p>
+		</div>
+
+		<div class="image-12">
+			<img class="Photo12" src="Images/the squad.jpg" alt="The Squad">
+			<p class="Photo12-desc">Career cosplaying ft. choreographed dance?</p>
+		</div>
+
+		<div class="image-13">
+			<img class="Photo13" src="Images/the duo in question pumorma.jpg" alt="Duo Posing">
+			<p class="Photo13-desc">Aura farming duo.</p>
+		</div>
+
+		<div class="image-14">
+			<img class="Photo14" src="Images/the high achievers.jpg" alt="High Achievers">
+			<p class="Photo14-desc">EY THE HIGH ACHIEVERS WALANG BUMABA NG HIGH HONORS.</p>
+		</div>
+
+		<div class="image-15">
+			<img class="Photo15" src="Images/us first intra date.jpg" alt="First Date">
+			<p class="Photo15-desc">Unexpected downpour on our first date but we had alot of fun nonetheless.</p>
+		</div>
+
+		<div class="image-16">
+			<img class="Photo16" src="Images/us cooking.jpg" alt="Cooking Together">
+			<p class="Photo16-desc">Stolen picture but it was cute.</p>
+		</div>
+
+		<div class="image-17">
+			<img class="Photo17" src="Images/us phone and book.jpg" alt="Phone and Book">
+			<p class="Photo17-desc">We look so cute together here. I love polaroid cameras.</p>
+		</div>
+
+		<div class="image-18">
+			<img class="Photo18" src="Images/paco park date.jpg" alt="Paco Park Date">
+			<p class="Photo18-desc">Paco park date with art sketching project. Time really does fly when you're having fun.</p>
+		</div>
+
+		<div class="image-19">
+			<img class="Photo19" src="Images/EARLY BDAY CELEB.jpg" alt="Early Birthday">
+			<p class="Photo19-desc">My early birthday celebration with her and my friends. I'm 19 and that number scares me.</p>
+		</div>
+
+		<div class="image-20">
+			<img class="Photo20" src="Images/Never forgetti.jpg" alt="Never Forget">
+			<p class="Photo20-desc">They will always be in my heart. The squad that pulled through Grade 12 and graduating high honors.</p>
+		</div>
+
+		<div class="image-21">
+			<img class="Photo21" src="Images/ganto dapat mag cr.jpg" alt="Mirror Pic After Reports">
+			<p class="Photo21-desc">Natapos ba naman 4 reportings in one day kaya nag mirror picture kame.</p>
+		</div>
+
+	</div>
+
+</body>
+</html
